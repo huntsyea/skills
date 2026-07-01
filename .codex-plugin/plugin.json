@@ -1,0 +1,38 @@
+{
+  "name": "mattpocock-skills",
+  "version": "1.0.1",
+  "description": "Matt Pocock's agent skills for disciplined software engineering workflows.",
+  "author": {
+    "name": "Matt Pocock",
+    "url": "https://github.com/mattpocock"
+  },
+  "homepage": "https://github.com/mattpocock/skills",
+  "repository": "https://github.com/huntsyea/skills",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "codex",
+    "engineering",
+    "skills"
+  ],
+  "skills": "./skills",
+  "interface": {
+    "displayName": "Matt Pocock Skills",
+    "shortDescription": "Engineering and productivity skills for disciplined agent workflows.",
+    "longDescription": "A curated set of engineering and productivity skills for planning, debugging, TDD, domain modeling, architecture review, and handoffs.",
+    "developerName": "Matt Pocock",
+    "category": "Productivity",
+    "capabilities": [
+      "Skills",
+      "Planning",
+      "Engineering"
+    ],
+    "websiteURL": "https://github.com/mattpocock/skills",
+    "defaultPrompt": [
+      "Ask which Matt Pocock skill fits this work.",
+      "Grill this implementation plan before coding.",
+      "Use TDD for this feature."
+    ],
+    "brandColor": "#111827"
+  }
+}
